@@ -46,6 +46,9 @@ body{
     position:relative;
     top:20px;
 }
+.topbar a{
+    color:#b1681f;
+}
 .search-box{
     display:inline-block;
     /* vertical-align:middle; */
@@ -81,6 +84,7 @@ input{
 }
 .pages a{
     text-decoration: none;
+    color:#6b5330;
     
 }
 .pages a li {
